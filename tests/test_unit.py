@@ -2,7 +2,7 @@ import pytest
 from app.logic import calculate_discount
 
 def test_calculate_discount_standard():
-    assert calculate_discount(100.0, 20.0) == 80.0
+    assert calculate_discount(100.0, 20.0) == 999.0
 
 def test_calculate_discount_zero():
     assert calculate_discount(50.0, 0.0) == 50.0
